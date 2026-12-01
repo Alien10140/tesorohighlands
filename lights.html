@@ -370,12 +370,12 @@
     };
     function errText(j) { return ERR[j.error] || ERR.net; }
 
-    function show(id) { ["notice", "app"].forEach(function (x) { $(x).hidden = x !== id; }); }
+    function show(id) { ["gate", "notice", "app"].forEach(function (x) { $(x).hidden = x !== id; }); }
     function notice(html) { $("notice").innerHTML = html; show("notice"); }
 
     function apply(j) {
       S.role = j.role; S.phase = j.phase; S.pins = j.pins || {}; S.mine = j.mine || [];
-      if (j.homes) setHomes(j.homes);
+      if (j.homes && j.homes.homes) setHomes(j.homes);
       if (S.phase === "closed") {
         notice('<h2>That’s a wrap for this season <span class="em">🎄</span></h2><p class="sub">Thanks to every house that lit up the hill. The map has been cleared, and it’ll be back next November.</p>');
         return false;
@@ -412,6 +412,7 @@
         btn.disabled = false;
         if (!j.ok) { code = ""; $("gateMsg").textContent = j.error === "setup" ? "The lights map isn't open yet. Check back soon." : errText(j); return; }
         save("tesoro.treats.code", val);
+        $("code").value = "";
         if (apply(j)) { show("app"); initMap(); render(); panelDefault(); startRefresh(); }
       });
     });
@@ -849,12 +850,17 @@
         if (apply(j)) { render(); if (!editing) panelDefault(); }
       });
     }
+    var refreshOn = false;
     function startRefresh() {
+      if (refreshOn) return;
+      refreshOn = true;
       setInterval(function () { if (Date.now() - lastPull >= 300e3) pull(); }, 15e3);
       document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible" && Date.now() - lastPull > 30e3) pull(); });
     }
 
     boot();
+    // "Open the map" was pressed before this script was ready (the form held it).
+    if ($("gateForm").getAttribute("data-early")) $("gateForm").dispatchEvent(new Event("submit", { cancelable: true }));
   })();
   </script>
   <script src="/nav.js?v=27" defer></script>

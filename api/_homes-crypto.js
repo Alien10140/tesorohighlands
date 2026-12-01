@@ -14,7 +14,11 @@ const ENC_PATH = path.join(__dirname, "_treat-homes.enc");
 const KEY_RE = /^[0-9a-fA-F]{64}$/;
 
 function keyBytes(env) {
-  const hex = (env && env.HOMES_DATA_KEY) || process.env.HOMES_DATA_KEY || "";
+  // When callers pass an explicit env object (tests), do not fall back to process.env
+  // — that would ignore TESORO_HOMES_FIXTURE-only scenarios while a real key is exported.
+  const hex = env
+    ? String(env.HOMES_DATA_KEY || "")
+    : String(process.env.HOMES_DATA_KEY || "");
   if (!KEY_RE.test(hex)) return null;
   return Buffer.from(hex, "hex");
 }
@@ -59,8 +63,15 @@ function writeEncFile(obj, dest, env) {
 function loadHomesData(opts) {
   const env = (opts && opts.env) || process.env;
   if (opts && opts.data) return opts.data;
-  // Tests / local without the key: small fixture (not real lots).
-  if (env.TESORO_HOMES_FIXTURE === "1" || env.TESORO_HOMES_FIXTURE === "true") {
+  // Prefer a real key whenever present so a stray TESORO_HOMES_FIXTURE=1 in
+  // prod cannot silently swap in the 40-lot test subdivision.
+  const hasKey = !!keyBytes(env);
+  const wantFixture = env.TESORO_HOMES_FIXTURE === "1" || env.TESORO_HOMES_FIXTURE === "true";
+  // Never use the fixture on Vercel, even if someone sets the flag.
+  if (wantFixture && env.VERCEL) {
+    throw new Error("TESORO_HOMES_FIXTURE is not allowed on Vercel");
+  }
+  if (wantFixture && !hasKey) {
     return require("../scripts/fixtures/homes-mini.js");
   }
   const encPath = (opts && opts.encPath) || ENC_PATH;
