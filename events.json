@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:19:10.020Z",
+  "generatedAt": "2026-12-01T01:59:58.141Z",
   "note": "Attendable events in the Santa Clarita Valley, auto-built from Eventbrite, the Santa Clarita Public Library calendar, the City of Santa Clarita calendar, the Performing Arts Center and Valencia Town Center, plus neighbor tips (event-tips.json), by scripts/fetch-events.mjs. Listings belong to their organizers; details can change — always check the source link.",
   "events": [
     {
@@ -91,6 +91,20 @@
       ],
       "source": "City of Santa Clarita",
       "added": "2026-11-28T03:20:31.991Z"
+    },
+    {
+      "title": "Holiday Gift Wrapping",
+      "url": "https://www.valenciatowncenter.com/event/46729-holiday-gift-wrapping",
+      "start": "2026-11-30T16:00",
+      "venue": "Valencia Town Center",
+      "city": "Valencia",
+      "free": false,
+      "price": null,
+      "audience": [
+        "teens"
+      ],
+      "source": "Valencia Town Center",
+      "added": "2026-12-01T01:59:58.140Z"
     },
     {
       "title": "Community Jazz Band: College Of The Canyons Music",
