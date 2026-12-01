@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-11-29T21:22:54.133Z",
+  "generatedAt": "2026-12-01T03:59:13.217Z",
   "model": "claude-haiku-4-5",
   "note": "AI-assisted event discovery via Claude web search. A supplement to the verified feeds — every item links to the page it was found on. Details can be wrong; always confirm at the source before relying on it.",
   "events": [
-    {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2026-11-29T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
-      "city": "Santa Clarita",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "Canyon Country Farmers Market",
-      "url": "https://calendar.santaclarita.gov/event/canyon_country_farmers_market",
-      "start": "2026-12-02T15:00",
-      "venue": "Canyon Country Community Center",
-      "city": "Canyon Country",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-27T22:07:46.485Z"
-    },
     {
       "title": "Holiday in the Park at Six Flags Magic Mountain",
       "url": "https://www.sixflags.com/magicmountain/events",
@@ -40,36 +10,82 @@
       "venue": "Six Flags Magic Mountain",
       "city": "Valencia",
       "free": false,
-      "price": "Included with park admission",
+      "price": null,
       "audience": [
         "kids",
-        "teens",
         "adults"
       ],
       "source": "Web (AI)",
-      "via": "Six Flags",
+      "via": "Six Flags Official",
       "added": "2026-11-29T21:22:54.133Z"
     },
     {
-      "title": "Free Home Depot Kids Workshop: Holiday Train",
-      "url": "https://www.homedepot.com/c/Kids_Workshops",
+      "title": "Punchlines Comedy Show at The MAIN",
+      "url": "https://atthemain.org/events-at-the-main/",
+      "start": "2026-12-05",
+      "venue": "The MAIN",
+      "city": "Newhall",
+      "free": false,
+      "price": null,
+      "audience": [
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "The MAIN",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Old Town Newhall Farmers Market",
+      "url": "https://santaclarita.gov/arts-and-culture/events/",
+      "start": "2026-12-05T08:30",
+      "venue": "Old Town Newhall Library",
+      "city": "Newhall",
+      "free": true,
+      "price": "Free",
+      "audience": [
+        "kids",
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "City of Santa Clarita",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Free Holiday Train Kids Workshop at Home Depot",
+      "url": "https://www.homedepot.com/c/kids-workshop",
       "start": "2026-12-05T09:00",
-      "venue": "The Home Depot, Golden Triangle Rd, Santa Clarita",
-      "city": "Santa Clarita",
+      "venue": "The Home Depot, Newhall Ranch Rd",
+      "city": "Valencia",
       "free": true,
       "price": "Free",
       "audience": [
         "kids"
       ],
       "source": "Web (AI)",
-      "via": "The Home Depot",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Home Depot Official",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Holidays at the Farm - Gilchrist Farm",
+      "url": "https://www.gilchristfarm.com",
+      "start": "2026-12-05T09:00",
+      "venue": "Gilchrist Farm",
+      "city": "Santa Clarita",
+      "free": true,
+      "price": "Free",
+      "audience": [
+        "kids",
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "Gilchrist Farm",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
       "title": "Family Literacy Festival at Old Town Newhall Library",
       "url": "https://library.santaclarita.gov/events/",
       "start": "2026-12-05T09:00",
-      "venue": "Old Town Newhall Library Branch",
+      "venue": "Old Town Newhall Library",
       "city": "Newhall",
       "free": true,
       "price": "Free",
@@ -79,74 +95,108 @@
       ],
       "source": "Web (AI)",
       "via": "Santa Clarita Public Library",
-      "added": "2026-11-29T21:22:54.133Z"
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Punchlines at The MAIN - Comedy Show",
-      "url": "https://atthemain.org/events-at-the-main/",
-      "start": "2026-12-05T20:00",
-      "venue": "The MAIN",
-      "city": "Newhall",
+      "title": "Polar Express Experience at Santa Clarita History Center",
+      "url": "https://www.zeffy.com/en-US/ticketing/polar-express-experience-2",
+      "start": "2026-12-05T12:00",
+      "venue": "Santa Clarita History Center, Hart Park",
+      "city": "Santa Clarita",
       "free": false,
-      "price": "$22 general, $17 seniors",
+      "price": "$25",
       "audience": [
-        "teens",
+        "kids",
         "adults"
       ],
       "source": "Web (AI)",
-      "via": "The MAIN",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Santa Clarita Valley Historical Society",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2026-12-06T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
+      "title": "It's a Wonderful Life - Canyon Theatre Guild",
+      "url": "https://canyontheatre.org",
+      "start": "2026-12-05T20:00",
+      "venue": "Canyon Theatre Guild",
+      "city": "Newhall",
+      "free": false,
+      "price": null,
+      "audience": [
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "Canyon Theatre Guild / SCVNews",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Holidays at the Farm - Gilchrist Farm",
+      "url": "https://www.gilchristfarm.com",
+      "start": "2026-12-06T09:00",
+      "venue": "Gilchrist Farm",
       "city": "Santa Clarita",
       "free": true,
       "price": "Free",
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Gilchrist Farm",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Valencia FivePoint Farmers' Market",
-      "url": "https://calendar.santaclarita.gov/event/valencia-fivepoint-farmers-market",
-      "start": "2026-12-06T08:30",
-      "venue": "Valencia FivePoint Farmers' Market",
+      "title": "Holiday in the Park at Six Flags Magic Mountain",
+      "url": "https://www.sixflags.com/magicmountain/events",
+      "start": "2026-12-11T10:30",
+      "venue": "Six Flags Magic Mountain",
       "city": "Valencia",
-      "free": true,
-      "price": "Free",
+      "free": false,
+      "price": null,
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
+      "via": "Six Flags Official",
       "added": "2026-11-29T21:22:54.133Z"
     },
     {
-      "title": "Canyon Country Farmers Market",
-      "url": "https://calendar.santaclarita.gov/event/canyon_country_farmers_market",
-      "start": "2026-12-09T15:00",
-      "venue": "Canyon Country Community Center",
-      "city": "Canyon Country",
+      "title": "Old Town Newhall Farmers Market",
+      "url": "https://santaclarita.gov/arts-and-culture/events/",
+      "start": "2026-12-12T08:30",
+      "venue": "Old Town Newhall Library",
+      "city": "Newhall",
       "free": true,
       "price": "Free",
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-27T22:07:46.485Z"
+      "via": "City of Santa Clarita",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Free Lowe's Kids Workshop: Holiday Trolley Car",
-      "url": "https://www.lowes.com/l/kids-club-workshops/",
+      "title": "Holidays at the Farm - Gilchrist Farm",
+      "url": "https://www.gilchristfarm.com",
+      "start": "2026-12-12T09:00",
+      "venue": "Gilchrist Farm",
+      "city": "Santa Clarita",
+      "free": true,
+      "price": "Free",
+      "audience": [
+        "kids",
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "Gilchrist Farm",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Free Holiday Trolley Car Kids Workshop at Lowe's",
+      "url": "https://www.lowes.com/workshops",
       "start": "2026-12-12T10:00",
-      "venue": "Lowe's Home Improvement, Bouquet Canyon Rd or Golden Valley Rd, Santa Clarita (select stores, call ahead)",
+      "venue": "Lowe's, Bouquet Canyon Rd",
       "city": "Santa Clarita",
       "free": true,
       "price": "Free",
@@ -154,209 +204,118 @@
         "kids"
       ],
       "source": "Web (AI)",
-      "via": "Lowe's",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Lowe's Official",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "One Christmas Night in Memphis",
-      "url": "https://pac.canyons.edu/",
-      "start": "2026-12-12T19:00",
-      "venue": "Santa Clarita Performing Arts Center at College of the Canyons",
-      "city": "Santa Clarita",
+      "title": "It's a Wonderful Life - Canyon Theatre Guild",
+      "url": "https://canyontheatre.org",
+      "start": "2026-12-12T20:00",
+      "venue": "Canyon Theatre Guild",
+      "city": "Newhall",
       "free": false,
       "price": null,
       "audience": [
         "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Performing Arts Center",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Canyon Theatre Guild / SCVNews",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2026-12-13T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
+      "title": "Holidays at the Farm - Gilchrist Farm",
+      "url": "https://www.gilchristfarm.com",
+      "start": "2026-12-13T09:00",
+      "venue": "Gilchrist Farm",
       "city": "Santa Clarita",
       "free": true,
       "price": "Free",
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Gilchrist Farm",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Valencia FivePoint Farmers' Market",
-      "url": "https://calendar.santaclarita.gov/event/valencia-fivepoint-farmers-market",
-      "start": "2026-12-13T08:30",
-      "venue": "Valencia FivePoint Farmers' Market",
+      "title": "Holiday in the Park at Six Flags Magic Mountain",
+      "url": "https://www.sixflags.com/magicmountain/events",
+      "start": "2026-12-18T10:30",
+      "venue": "Six Flags Magic Mountain",
       "city": "Valencia",
-      "free": true,
-      "price": "Free",
+      "free": false,
+      "price": null,
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
+      "via": "Six Flags Official",
       "added": "2026-11-29T21:22:54.133Z"
     },
     {
-      "title": "Canyon Country Farmers Market",
-      "url": "https://calendar.santaclarita.gov/event/canyon_country_farmers_market",
-      "start": "2026-12-16T15:00",
-      "venue": "Canyon Country Community Center",
-      "city": "Canyon Country",
+      "title": "Old Town Newhall Farmers Market",
+      "url": "https://santaclarita.gov/arts-and-culture/events/",
+      "start": "2026-12-19T08:30",
+      "venue": "Old Town Newhall Library",
+      "city": "Newhall",
       "free": true,
       "price": "Free",
       "audience": [
-        "everyone"
+        "kids",
+        "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-27T22:07:46.485Z"
+      "via": "City of Santa Clarita",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "The Nutcracker - Santa Clarita Ballet Company",
-      "url": "https://santaclaritaballet.net",
+      "title": "Holidays at the Farm - Gilchrist Farm",
+      "url": "https://www.gilchristfarm.com",
+      "start": "2026-12-19T09:00",
+      "venue": "Gilchrist Farm",
+      "city": "Santa Clarita",
+      "free": true,
+      "price": "Free",
+      "audience": [
+        "kids",
+        "adults"
+      ],
+      "source": "Web (AI)",
+      "via": "Gilchrist Farm",
+      "added": "2026-12-01T03:59:13.217Z"
+    },
+    {
+      "title": "Santa Clarita Ballet - The Nutcracker",
+      "url": "https://www.santaclaritaballet.net/calendar",
       "start": "2026-12-19T13:00",
       "venue": "Santa Clarita Performing Arts Center at College of the Canyons",
       "city": "Santa Clarita",
       "free": false,
-      "price": "$70+",
+      "price": "$70",
       "audience": [
         "kids",
-        "teens",
         "adults"
       ],
       "source": "Web (AI)",
-      "via": "Santa Clarita Ballet Company",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Santa Clarita Ballet",
+      "added": "2026-12-01T03:59:13.217Z"
     },
     {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2026-12-20T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
-      "city": "Santa Clarita",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "Valencia FivePoint Farmers' Market",
-      "url": "https://calendar.santaclarita.gov/event/valencia-fivepoint-farmers-market",
-      "start": "2026-12-20T08:30",
-      "venue": "Valencia FivePoint Farmers' Market",
-      "city": "Valencia",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "The Nutcracker - Santa Clarita Ballet Company",
-      "url": "https://santaclaritaballet.net",
-      "start": "2026-12-20T13:00",
-      "venue": "Santa Clarita Performing Arts Center at College of the Canyons",
-      "city": "Santa Clarita",
-      "free": false,
-      "price": "$70+",
-      "audience": [
-        "kids",
-        "teens",
-        "adults"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Ballet Company",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "It's a Wonderful Life at Canyon Theatre Guild",
-      "url": "https://www.canyontheatre.org/2026-27season",
-      "start": "2026-12-23T20:00",
+      "title": "It's a Wonderful Life - Canyon Theatre Guild",
+      "url": "https://canyontheatre.org",
+      "start": "2026-12-19T20:00",
       "venue": "Canyon Theatre Guild",
-      "city": "Santa Clarita",
+      "city": "Newhall",
       "free": false,
-      "price": "$25 adults, $21 juniors/seniors",
+      "price": null,
       "audience": [
-        "kids",
-        "teens",
         "adults"
       ],
       "source": "Web (AI)",
-      "via": "Canyon Theatre Guild",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2026-12-27T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
-      "city": "Santa Clarita",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "Valencia FivePoint Farmers' Market",
-      "url": "https://calendar.santaclarita.gov/event/valencia-fivepoint-farmers-market",
-      "start": "2026-12-27T08:30",
-      "venue": "Valencia FivePoint Farmers' Market",
-      "city": "Valencia",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
-    },
-    {
-      "title": "Canyon Country Farmers Market",
-      "url": "https://calendar.santaclarita.gov/event/canyon_country_farmers_market",
-      "start": "2026-12-30T15:00",
-      "venue": "Canyon Country Community Center",
-      "city": "Canyon Country",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-27T22:07:46.485Z"
-    },
-    {
-      "title": "Santa Clarita Certified Farmers Market",
-      "url": "https://calendar.santaclarita.gov/",
-      "start": "2027-01-03T08:00",
-      "venue": "College of the Canyons Parking Lot 5, Valencia Boulevard & Rockwell Canyon Road",
-      "city": "Santa Clarita",
-      "free": true,
-      "price": "Free",
-      "audience": [
-        "everyone"
-      ],
-      "source": "Web (AI)",
-      "via": "Santa Clarita Community Calendar",
-      "added": "2026-11-29T21:22:54.133Z"
+      "via": "Canyon Theatre Guild / SCVNews",
+      "added": "2026-12-01T03:59:13.217Z"
     }
   ]
 }
